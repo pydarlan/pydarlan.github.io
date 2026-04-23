@@ -18,7 +18,7 @@
       desc: 'Site completo para escritório de advogados. Visual sofisticado e profissional, com apresentação institucional sólida, áreas de atuação bem definidas, equipe jurídica destacada, depoimentos de clientes, formulário de contato/orçamento e elementos que transmitam credibilidade, confiança e autoridade jurídica.',
       tech: ['HTML5', 'CSS3', 'JavaScript'],
       bg: 'linear-gradient(135deg, #4a5f67 0%, #7f9473 100%)',
-      url: 'https://pydarlan.github.io/Advocacia-Ferreira/',
+      url: 'https://pyjovemcatolico.github.io/Advocacia-Ferreira/',
     },
     {
       id: '1',
@@ -27,7 +27,7 @@
       desc: 'Landing page para venda de curso de maquiagem, com visual atraente e feminino, focada em conversão, apresentando benefícios do curso, prova social, conteúdo programático e chamada forte para compra.',
       tech: ['HTML5', 'CSS3', 'JavaScript'],
       bg: 'linear-gradient(135deg, #5c374b 0%, #c02c20 100%)',
-      url: 'https://pydarlan.github.io/Landing-Maquiagem/',
+      url: 'https://pyjovemcatolico.github.io/Maquiagem-Pro/',
     },
     {
       id: '2',
@@ -36,7 +36,7 @@
       desc: 'Site completo para fotógrafo, com visual artístico e impactante, focado em portfólio de imagens, apresentação do profissional e captação de novos clientes.',
       tech: ['HTML5', 'CSS3', 'JavaScript'],
       bg: 'linear-gradient(135deg, #1f1f1f 0%, #4a5f67 100%)',
-      url: 'https://pydarlan.github.io/Marcos-Vidal-Fotografia/',
+      url: 'https://pyjovemcatolico.github.io/Marcos-Vidal-fotografia/',
     },
     {
       id: '3',
@@ -45,16 +45,16 @@
       desc: 'Site completo para clínica hospitalar. Visual limpo e acolhedor, com apresentação institucional, especialidades médicas, equipe de profissionais, informações sobre serviços, área de agendamento, formulário de contato e elementos que transmitam segurança e confiança.',
       tech: ['HTML5', 'CSS3', 'JavaScript'],
       bg: 'linear-gradient(135deg, #7f9473 0%, #d3c795 100%)',
-      url: 'https://pydarlan.github.io/Clinica-Vita/',
+      url: 'https://pyjovemcatolico.github.io/Clinica-Vita/',
     },
     {
       id: '4',
-      title: 'Valore Imóveis',
+      title: 'Corretora Valore',
       category: 'Landing Page',
       desc: 'Landing page para corretora de imóveis, com visual moderno e confiável, focada na captação de leads, destacando oportunidades de imóveis, benefícios de investimento e chamadas estratégicas para contato.',
       tech: ['HTML5', 'CSS3', 'JavaScript'],
       bg: 'linear-gradient(135deg, #d15c57 0%, #5c374b 100%)',
-      url: 'https://pydarlan.github.io/Corretora-Valore/',
+      url: 'https://pyjovemcatolico.github.io/Corretora-Valore/',
     },
     {
       id: '5',
@@ -63,7 +63,7 @@
       desc: 'Site para academia, com visual moderno e energético, destacando treinos, planos e incentivo à matrícula.',
       tech: ['HTML5', 'CSS3', 'JavaScript'],
       bg: 'linear-gradient(135deg, #d9d4a8 0%, #7f9473 100%)',
-      url: 'https://pydarlan.github.io/ApexForge-Academia/',
+      url: 'https://pyjovemcatolico.github.io/Apex-Forge-Academia/',
     },
   ];
 
